@@ -1,0 +1,5 @@
+{
+  "name": "GitHub Profile Job Role Analyzer",
+  "description": "Analyze your GitHub profile to predict suitable job roles based on skills, repositories, and activity using AI.",
+  "requestFramePermissions": []
+}
